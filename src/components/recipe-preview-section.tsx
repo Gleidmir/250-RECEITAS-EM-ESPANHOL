@@ -55,7 +55,7 @@ const OFFICIAL_RECIPES = [
     title: "Pudín de Chía con Leche de Almendras y Frutos Rojos",
     prepTime: "5 minutos (+ 4 horas de refrigeración) • 2 porciones",
     gi: "Rico en Fibra y Omega-3 / Sin Almidones",
-    icon: "🫐",
+    icon: "🍓",
     color: "from-purple-500/10 to-indigo-500/5 border-purple-200",
     badgeBg: "bg-purple-100 text-purple-900 border-purple-300",
     ingredients: [
