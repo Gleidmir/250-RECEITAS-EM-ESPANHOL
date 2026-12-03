@@ -25,7 +25,7 @@ import bonusCoverAsset from "@/assets/capa-superando-diabetes.png.asset.json";
 
 // Portadas restauradas de los e-books (principal y bonus)
 const MAIN_EBOOK_COVER = "https://i.postimg.cc/dtpcWGvL/CAPA-ESPANHOL.png";
-const BONUS_EBOOK_COVER = "https://i.postimg.cc/jjT99X1S/Gemini-Generated-Image-h6eafvh6eafvh6ea.png";
+const BONUS_EBOOK_COVER = "https://i.postimg.cc/B60HJynz/CAPA-SUPERANDO-O-DIABETES-ESPA.jpg";
 
 const CHECKOUT_URL = "https://pay.hotmart.com/R107911179I?checkoutMode=10";
 
